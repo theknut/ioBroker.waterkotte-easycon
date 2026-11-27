@@ -10,6 +10,6 @@
     "updateInterval": "Update interval",
     "updateIntervalHelp": "In seconds (default = 300 seconds = 5 minutes)",
     "updateIntervalValidator": "Must be > 20 and < 86400",
-    "username": "username",
+    "username": "Username",
     "waterkotte-easycon adapter settings": "Adapter settings for waterkotte-easycon"
 }
